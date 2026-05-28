@@ -1,16 +1,24 @@
-## Hi there 👋
+# Stateflow Labs
 
-<!--
-**stateflow-dev/stateflow-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Adaptive runtime infrastructure for stateful AI systems.
 
-Here are some ideas to get you started:
+We build lightweight runtime intelligence for:
+- AI agents
+- automation systems
+- observability
+- resilient orchestration
+- adaptive decision systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core principles
+- Stateful AI
+- Adaptive runtime behavior
+- Event-driven orchestration
+- Lightweight cognition
+- Resilient recovery
+
+## Tech stack
+Python • FastAPI • AsyncIO • Redis • PostgreSQL
+
+---
+
+> “Runtime intelligence for adaptive AI.”
