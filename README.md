@@ -1,4 +1,4 @@
-# Stateflow Labs
+# Sevlaq Labs
 
 Adaptive runtime infrastructure for stateful AI systems.
 
